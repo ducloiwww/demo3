@@ -1,0 +1,22 @@
+:root{
+  --accent: #4cc9f0;
+  --muted:#555;
+  --bg: #fff;
+}
+*{box-sizing:border-box}
+body{font-family: 'Segoe UI', Arial, sans-serif;margin:0;color:#111;background:var(--bg)}
+.hero-variant{padding-top:110px;padding-bottom:80px;background:linear-gradient(135deg,#f0f9ff,#fff)}
+.work-card{transition:transform .25s ease,box-shadow .25s ease}
+.work-card:hover{transform:translateY(-6px);box-shadow:0 10px 20px rgba(0,0,0,0.08)}
+.skill{padding:18px;border-radius:12px;background:#fff;border:1px solid #f0f0f0;box-shadow:0 6px 12px rgba(0,0,0,0.03)}
+#topBtn{position:fixed;right:18px;bottom:18px;display:none;border-radius:8px;padding:8px 10px}
+@media screen and (min-width:772px){
+  .work-card img{max-height:30vh;object-fit:cover}
+  .work-card{width:45%}
+}
+@media screen and (min-width:998px){
+  .work-card{width:30%}
+}
+@media screen and (max-width:771px){
+  .navbar .nav{display:none}
+}
